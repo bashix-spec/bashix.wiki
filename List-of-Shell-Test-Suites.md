@@ -34,7 +34,7 @@ ALL are optional?
 * expect assertions - denormalized?
   * {shell1, stdout, stderr, status}
   * {shell2, stdout, stderr, status}
-  * {shell_regex, expect_stdout, expect_stderr, expect_status}
+  * {shell_regex, stdout, stderr, status}
 * tags: "failures_allowed" ?
 
 
