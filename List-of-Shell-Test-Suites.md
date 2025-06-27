@@ -35,8 +35,9 @@ ALL are optional?
   * {shell1, stdout, stderr, status}
   * {shell2, stdout, stderr, status}
   * {shell_regex, stdout, stderr, status}
-* tags: "failures_allowed" ?
-
+* tags:
+  * "failures_allowed" ?
+  * oils_file: "assign-extended"
 
 ### Schema for Results
 
@@ -55,6 +56,20 @@ For all of the following
 ### jq or xq commands
 
 TODO
+
+
+
+## XML with attributes better?
+
+* we tag STDOUT STDERR assertions with different shells ...
+  * could be `mksh="1" osh="1"`
+  * or shells="mksh osh"
+* and then you can tag the ACTUAL text too
+
+XML might be better for rendering to HTML
+
+Could use YSH!
+
 
 
 
