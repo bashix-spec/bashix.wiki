@@ -1,0 +1,8 @@
+- [[Oils Spec Tests]]
+  - with a couple files from `toysh` -- more could be imported from Landley's blog
+- Smoosh Test Suite (run by Oils)
+- `brush` test suite is specified in YAML, and uses bash as an **oracle**
+- bash-completion test suite
+  - run by `brush`
+- GNU Bash Test Suite
+  - run by `sush`
