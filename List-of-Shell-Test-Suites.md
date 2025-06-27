@@ -13,5 +13,7 @@ It would be nice to have something uniform...
 
 - Oils uses a custom format based on shell - https://github.com/oils-for-unix/oils/wiki/Spec-Tests
 - Smoosh uses `CASE.test CASE.out CASE.err` files, which is similar in concept - https://github.com/mgree/smoosh/tree/master/tests/shell
+- brush uses YAML (no assertions because they are oracle tests)
 - toysh?
+
 
