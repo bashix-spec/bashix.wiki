@@ -31,9 +31,9 @@ ALL are optional?
 
 * sh_code_str
 * sh_dialect  = this could be POSIX sh, bash, etc.
-* assertions - denormalized?
-  * {shell1, expect_stdout, expect_stderr, expect_status}
-  * {shell2, expect_stdout, expect_stderr, expect_status}
+* expect assertions - denormalized?
+  * {shell1, stdout, stderr, status}
+  * {shell2, stdout, stderr, status}
   * {shell_regex, expect_stdout, expect_stderr, expect_status}
 * tags: "failures_allowed" ?
 
@@ -51,6 +51,10 @@ For all of the following
 * each test runs in a clean temp dir?
 * `$SH` vs. `$TEST_SHELL`
 
+
+### jq or xq commands
+
+TODO
 
 
 
