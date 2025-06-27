@@ -17,3 +17,42 @@ It would be nice to have something uniform...
 - toysh?
 
 
+
+## Idea for Common Format
+
+- JSON that can be re-exported to `CASE.test CASE.out CASE.err` with `jq`
+- XML that can be re-exported to `CASE.test CASE.out CASE.err` with an equivalent too, like xq?
+
+I think it should be a FLAT list of records, with TAGS.
+
+### Schema for Tests
+
+ALL are optional?
+
+* sh_code_str
+* sh_dialect  = this could be POSIX sh, bash, etc.
+* assertions - denormalized?
+  * {shell1, expect_stdout, expect_stderr, expect_status}
+  * {shell2, expect_stdout, expect_stderr, expect_status}
+  * {shell_regex, expect_stdout, expect_stderr, expect_status}
+* tags: "failures_allowed" ?
+
+
+### Schema for Results
+
+For all of the following
+
+* actual - for analyzing runs!!
+  * actual_stdout
+  * actual_stderr
+  * actual_status
+
+
+### Runtime
+
+* each test runs in a clean temp dir?
+* `$SH` vs. `$TEST_SHELL`
+
+
+
+
