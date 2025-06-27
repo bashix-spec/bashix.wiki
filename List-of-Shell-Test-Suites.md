@@ -43,9 +43,7 @@ ALL are optional?
 For all of the following
 
 * actual - for analyzing runs!!
-  * actual_stdout
-  * actual_stderr
-  * actual_status
+  * {sh_name, stdout, stderr, status}
 
 
 ### Runtime
