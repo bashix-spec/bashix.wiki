@@ -28,7 +28,9 @@ It would be nice to have something uniform...
 ## Idea for Common Format
 
 - JSON that can be re-exported to `CASE.test CASE.out CASE.err` with `jq`
-- XML that can be re-exported to `CASE.test CASE.out CASE.err` with an equivalent too, like xq?
+  - JSON can be imported from other test suites
+- and use `yq` to print it as YAML -- for readability
+
 
 I think it should be a FLAT list of records, with TAGS.
 
@@ -36,11 +38,12 @@ I think it should be a FLAT list of records, with TAGS.
 
 ALL are optional?
 
-* sh_code_str
+* code_str
 * sh_dialect  = this could be POSIX sh, bash, etc.
-* expect assertions - denormalized?
+* assertions: []
   * {shell1, stdout, stderr, status}
   * {shell2, stdout, stderr, status}
+  * {tags: ["mksh", "mksh2"], stdout, stderr, status}
   * {shell_regex, stdout, stderr, status}
 * tags:
   * "failures_allowed" ?
@@ -73,10 +76,9 @@ TODO
   * or shells="mksh osh"
 * and then you can tag the ACTUAL text too
 
-XML might be better for rendering to HTML
+XML might be better for rendering to HTML.
 
-Could use YSH!
+No - XML is more ambiguous about whitespace.
 
-
-
+JSON seems better.
 
