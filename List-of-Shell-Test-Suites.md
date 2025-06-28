@@ -10,7 +10,7 @@
   - <https://github.com/shellgei/rusty_bash_test/blob/main/test.bash>
 - GNU Bash Test Suite
   - <https://github.com/bminor/bash/tree/master/tests>
-  - `sh run-all`
+  - `sh run-all` - <https://github.com/bminor/bash/blob/master/tests/run-all>
 
 
 
