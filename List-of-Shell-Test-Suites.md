@@ -6,8 +6,8 @@
   - one big file with `testing` function ? <https://github.com/landley/toybox/blob/master/tests/sh.test>
     - includes `$BROKEN` annotation
   - although there are more at <https://landley.net/notes.html>
-- `sush` tests, based on GNU bash test suite?
-  - <https://github.com/shellgei/rusty_bash_test>
+- `sush` tests - some code from GNU bash test suite?
+  - <https://github.com/shellgei/rusty_bash_test/blob/main/test.bash>
 - GNU Bash Test Suite
 
 
