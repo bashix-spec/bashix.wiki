@@ -4,6 +4,7 @@
 - `brush` test suite is specified in YAML, and uses bash as an **oracle**
 - toybox tests
   - one big file with `testing` function ? <https://github.com/landley/toybox/blob/master/tests/sh.test>
+    - includes `$BROKEN` annotation
   - although there are more at <https://landley.net/notes.html>
 - GNU Bash Test Suite
   - run by `sush`
