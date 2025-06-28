@@ -2,10 +2,16 @@
   - with a couple files from `toysh` -- more could be imported from Landley's blog
 - [Smoosh Test Suite](https://github.com/mgree/smoosh/tree/master/tests/shell) (run by Oils)
 - `brush` test suite is specified in YAML, and uses bash as an **oracle**
-- bash-completion test suite
-  - run by `brush`
+- toybox tests
+  - one big file with `testing` function ? <https://github.com/landley/toybox/blob/master/tests/sh.test>
+  - although there are more at <https://landley.net/notes.html>
 - GNU Bash Test Suite
   - run by `sush`
+
+App Test Suites
+
+- bash-completion test suite
+  - run by `brush`
 
 ## Test Data Formats
 
