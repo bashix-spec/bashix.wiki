@@ -9,6 +9,9 @@
 - `sush` tests - some code from GNU bash test suite?
   - <https://github.com/shellgei/rusty_bash_test/blob/main/test.bash>
 - GNU Bash Test Suite
+  - <https://github.com/bminor/bash/tree/master/tests>
+  - `sh run-all`
+
 
 
 App Test Suites
