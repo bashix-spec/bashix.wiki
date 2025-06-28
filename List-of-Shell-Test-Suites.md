@@ -13,6 +13,14 @@
   - `sh run-all` - <https://github.com/bminor/bash/blob/master/tests/run-all>
 
 
+bash has per-file tests like this:
+
+```
+${THIS_SH} ./appendop.tests > ${BASH_TSTOUT} 2>&1
+diff ${BASH_TSTOUT} appendop.right && rm -f ${BASH_TSTOUT}
+```
+
+
 
 App Test Suites
 
