@@ -27,7 +27,7 @@ diff ${BASH_TSTOUT} appendop.right && rm -f ${BASH_TSTOUT}
 ## App Test Suites
 
 - Koichi recommends <https://github.com/akinomyoga/ble.sh/blob/master/lib/test-bash.sh>
-  - which seems to test bash, not just `ble.sh`
+  - which seems to test bash, not just `ble.sh`. -> These are the tests for Bash bugs in the past and the behavioral changes in Bash. These might be used to observe the incompatible changes in Bash and also to observe the past bugs of Bash.
 - bash-completion test suite
   - run by `brush`
 
