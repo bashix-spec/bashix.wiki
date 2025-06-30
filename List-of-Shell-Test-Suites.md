@@ -1,3 +1,5 @@
+## Shell Test Suites
+
 - [[Oils Spec Tests]]
   - with a couple files from `toysh` -- more could be imported from Landley's blog
 - [Smoosh Test Suite](https://github.com/mgree/smoosh/tree/master/tests/shell) (run by Oils)
@@ -22,9 +24,10 @@ diff ${BASH_TSTOUT} appendop.right && rm -f ${BASH_TSTOUT}
 ```
 
 
+## App Test Suites
 
-App Test Suites
-
+- Koichi recommends <https://github.com/akinomyoga/ble.sh/blob/master/lib/test-bash.sh>
+  - which seems to test bash, not just `ble.sh`
 - bash-completion test suite
   - run by `brush`
 
