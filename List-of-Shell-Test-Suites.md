@@ -14,6 +14,9 @@
 - GNU Bash Test Suite
   - <https://github.com/bminor/bash/tree/master/tests>
   - `sh run-all` - <https://github.com/bminor/bash/blob/master/tests/run-all>
+- OpenBSD ksh test suite
+  - <https://github.com/openbsd/src/tree/master/regress/bin/ksh>  (link from `tleguern`)
+
 
 
 bash has per-file tests like this:
