@@ -1,8 +1,10 @@
 ## Shell Test Suites
 
 - [[Oils Spec Tests]]
+  - uses a custom format based on shell
   - with a couple files from `toysh` -- more could be imported from Landley's blog
 - [Smoosh Test Suite](https://github.com/mgree/smoosh/tree/master/tests/shell) (run by Oils)
+  - uses `CASE.test CASE.out CASE.err CASE.ec` files
 - `brush` test suite is specified in YAML, and uses bash as an **oracle**
   - <https://github.com/reubeno/brush/tree/main/brush-shell/tests/cases>
 - toybox tests
@@ -32,15 +34,6 @@ diff ${BASH_TSTOUT} appendop.right && rm -f ${BASH_TSTOUT}
   - which seems to test bash, not just `ble.sh`. -> These are the tests for Bash bugs in the past and the behavioral changes in Bash. These might be used to observe the incompatible changes in Bash and also to observe past bugs of Bash.
 - bash-completion test suite
   - run by `brush`
-
-## Test Data Formats
-
-It would be nice to have something uniform...
-
-- Oils uses a custom format based on shell - https://github.com/oils-for-unix/oils/wiki/Spec-Tests
-- Smoosh uses `CASE.test CASE.out CASE.err` files, which is similar in concept - https://github.com/mgree/smoosh/tree/master/tests/shell
-- brush uses YAML (no assertions because they are oracle tests)
-- toysh?
 
 
 
