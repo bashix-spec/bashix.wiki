@@ -3,8 +3,8 @@
 - [[Oils Spec Tests]]
   - with a couple files from `toysh` -- more could be imported from Landley's blog
 - [Smoosh Test Suite](https://github.com/mgree/smoosh/tree/master/tests/shell) (run by Oils)
-  - <https://github.com/reubeno/brush/tree/main/brush-shell/tests/cases>
 - `brush` test suite is specified in YAML, and uses bash as an **oracle**
+  - <https://github.com/reubeno/brush/tree/main/brush-shell/tests/cases>
 - toybox tests
   - one big file with `testing` function ? <https://github.com/landley/toybox/blob/master/tests/sh.test>
     - includes `$BROKEN` annotation
